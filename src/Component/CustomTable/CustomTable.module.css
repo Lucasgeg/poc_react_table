@@ -1,0 +1,244 @@
+.container {
+  position: relative;
+  overflow: auto;
+  border-radius: 0.75rem;
+  background-color: #ffffff;
+  padding: 0.5rem;
+  box-shadow: 0 10px 15px -3px rgba(15, 23, 42, 0.25);
+}
+
+@media (min-width: 640px) {
+  .container {
+    padding: 1rem;
+  }
+}
+
+.titleWrapper {
+  margin-bottom: 0.25rem;
+}
+
+.title {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #1f2933;
+}
+
+@media (min-width: 640px) {
+  .title {
+    font-size: 1.125rem;
+  }
+}
+
+.inner {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.scrollArea {
+  flex: 1 1 auto;
+  overflow: auto;
+  padding-bottom: 1.25rem;
+}
+
+.table {
+  min-width: 100%;
+  font-size: 0.75rem;
+  color: #1f2933;
+}
+
+@media (min-width: 640px) {
+  .table {
+    font-size: 0.875rem;
+  }
+}
+
+.thead {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-image: linear-gradient(to right, #dbeafe, #f3e8ff);
+}
+
+.th {
+  border-bottom: 1px solid #e5e7eb;
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.75rem;
+  color: #374151;
+}
+
+@media (min-width: 640px) {
+  .th {
+    font-size: 0.75rem;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+  }
+}
+
+.thLeft {
+  text-align: left;
+}
+
+.thRight {
+  text-align: right;
+}
+
+.tbody {
+  border-top: 1px solid #e5e7eb;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.tr {
+  transition-property: background-color;
+  transition-duration: 150ms;
+}
+
+.tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+
+.tr:hover {
+  background-color: #eff6ff;
+}
+
+.td {
+  border-bottom: 1px solid #f3f4f6;
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+  font-size: 0.75rem;
+}
+
+@media (min-width: 640px) {
+  .td {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    padding-top: 1.25rem;
+    padding-bottom: 1.25rem;
+    font-size: 0.875rem;
+  }
+}
+
+.tdLeft {
+  text-align: left;
+}
+
+.tdRight {
+  text-align: right;
+}
+
+/* Cell component styles */
+.cellIconContainer {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.cellIcon {
+  width: 0.75rem;
+  height: 0.75rem;
+  display: inline-block;
+}
+
+.cellIconFilled {
+  color: currentColor;
+  fill: currentColor;
+}
+
+.cellIconEmpty {
+  color: #d1d5db;
+  fill: currentColor;
+}
+
+.cellStarFilled {
+  color: #fbbf24;
+}
+
+.cellEarthFilled {
+  color: #3b82f6;
+}
+
+.cellText {
+  /* Additional text styling if needed */
+}
+
+/* Sorting styles */
+.thSortable {
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.15s ease-in-out;
+}
+
+.thSortable:hover {
+  background-color: rgba(59, 130, 246, 0.1);
+}
+
+.sortIcon {
+  display: inline-block;
+  margin-left: 0.25rem;
+  width: 0.75rem;
+  height: 0.75rem;
+  transition: transform 0.15s ease-in-out;
+}
+
+.sortIconAsc {
+  transform: rotate(180deg);
+}
+
+.sortIconDesc {
+  transform: rotate(0deg);
+}
+
+/* Status colors for demo */
+.statusActive {
+  color: #059669; /* green-600 */
+}
+
+.statusInactive {
+  color: #dc2626; /* red-600 */
+}
+
+.fontSemibold {
+  font-weight: 600;
+}
+
+/* Section styles */
+.sectionHeader {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background-color: #f3f4f6;
+  border-bottom: 2px solid #e5e7eb;
+  padding: 0.75rem 1rem;
+  font-weight: 700;
+  font-size: 1.125rem;
+  color: #1f2937;
+  margin: 0;
+}
+
+.sectionHeaderRow {
+  background-color: #f3f4f6;
+}
+
+.sectionHeaderCell {
+  padding: 0.75rem 1rem;
+  font-weight: 700;
+  font-size: 1.125rem;
+  color: #1f2937;
+  border-bottom: 2px solid #e5e7eb;
+  position: sticky;
+  top: 0;
+  z-index: 15;
+  background-color: #f3f4f6;
+}
+
+.sectionHeaderRow {
+  background-color: #f3f4f6;
+}
